@@ -22,6 +22,12 @@
 
 `需求拆决策树` · `脚本验收` · `MIT`
 
+**[crlf-doctor](https://github.com/LvHR520/crlf-doctor)** — 修好那些双击才报错的 Windows 脚本
+
+`.vbs` / `.ps1` / `.bat` 被改成 LF 换行时，编辑器里一切正常，双击那一刻才炸。一条命令查出来并修好。
+
+`零依赖` · `CI 可用` · `MIT`
+
 **[dsh-acceptance-gate](https://github.com/LvHR520/dsh-acceptance-gate)** — 交付前自动跑验收
 
 一个 DSH 插件：要交付的文件落在工作区里，就先跑一遍验收脚本，退出码非 0 直接驳回并列出失败的断言。
