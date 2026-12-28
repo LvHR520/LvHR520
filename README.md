@@ -13,6 +13,7 @@
 
 | 项目 | 一句话 | 适合谁 |
 |---|---|---|
+| [term2gif](https://github.com/LvHR520/term2gif) | 把一条命令的真实输出渲染成终端风格 GIF，不录屏、不装 ffmpeg | 写 README 演示的人 |
 | [mdlint-cn](https://github.com/LvHR520/mdlint-cn) | 中文 Markdown 排版检查：中英文间缺空格、半角标点，5 条规则 4 条可自动修 | 写中文 README / 文档的人 |
 | [release-audit](https://github.com/LvHR520/release-audit) | 把 Release 的 zip 拉下来解压实跑，证明陌生人拿到能用 | 发版的人 |
 | [repo-preflight](https://github.com/LvHR520/repo-preflight) | 发布前自检：本机路径、令牌、README 死链、装不起来的包 | 发版的人 |
